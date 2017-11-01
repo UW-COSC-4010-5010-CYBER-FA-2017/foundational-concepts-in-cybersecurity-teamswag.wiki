@@ -1,0 +1,3 @@
+According to the slides in "10-first-principles", least privilege is allowing "the minimum number of privileges necessary to accomplish the task."
+
+This one is easily demonstrated in our Domain Separation examples, with the Bad Gibson allowing the guest user to access commands that ultimately allow the guest user to escalate their access, while the Gibson obscures and hides any information that would be above a user's privilege level.
